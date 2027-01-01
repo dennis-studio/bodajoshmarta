@@ -413,7 +413,9 @@ body.editing .faq-a { display: block !important; }
   function stay() {
     var h = titleBlock('st.title', 'Allotjament i plans', 'Stay and explore', [['st.sub', 'Si us voleu quedar uns dies més, aquí teniu on dormir i alguns dels nostres llocs preferits.', 'If you’re staying a few days longer, here’s where to sleep and a few of our favourite places.']]);
     var HOTELS = [['Ibis Styles Barcelona Centre', 2], ['Praktik Bakery', 3], ['Praktik Garden', 3], ['Praktik Vinoteca', 3], ['Hotel Catalonia Park Putxet', 3], ['Hotel Pulitzer', 4], ['Casa Bonay', 4], ['The Hoxton', 4], ['Sir Victor', 5]];
-    h += '<section class="col sec" style="padding-top:24px">' + E('st.h', 'Hotels que recomanem', 'Hotels we recommend', 'h2') + '<div class="places" style="margin-top:18px">';
+    h += '<section class="col sec" style="padding-top:24px">' + E('st.h', 'Hotels que recomanem', 'Hotels we recommend', 'h2') +
+      '<div style="margin-top:14px">' + P('st.hp', 'Aquests són alguns hotels que coneixem i ens agraden. Si voleu més idees, o heu trobat una altra opció i voleu la nostra opinió sobre la ubicació, escriviu-nos directament.', 'These are some hotels we know and like. If you’d like more ideas, or you’ve found somewhere else and want our opinion on the location, feel free to get in touch with us directly.') + '</div>' +
+      '<div class="places" style="margin-top:18px">';
     HOTELS.forEach(function (x, i) {
       h += '<div class="row">' + plink(x[0], E('st.hot' + i + '.n', x[0], x[0], 'h3')) + '<span class="stars" role="img" aria-label="' + x[1] + (LANG === 'ca' ? ' estrelles' : ' stars') + '">' + new Array(x[1] + 1).join('★') + '</span></div>';
     });
